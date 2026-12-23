@@ -12,7 +12,7 @@ Title: `docs: add Voicefinder community provider`
 
 ## Background
 
-Voicefinder provides realistic text to speech (Voyager 1 model, 800+ voices in 55+ languages) with an AI SDK community provider that implements `SpeechModelV4`.
+Voicefinder provides realistic text to speech (Voyager 1 model, 800+ voices in 68 languages) with an AI SDK community provider that implements `SpeechModelV4`.
 
 ## Summary
 

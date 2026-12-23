@@ -1,7 +1,7 @@
 {
   "name": "@voicefinder/ai-sdk-provider",
   "version": "0.1.0",
-  "description": "Voicefinder provider for the Vercel AI SDK: realistic text to speech with the Voyager 1 model (800+ voices, 55+ languages) through generateSpeech.",
+  "description": "Voicefinder provider for the Vercel AI SDK: realistic text to speech with the Voyager 1 model (800+ voices, 68 languages) through generateSpeech.",
   "keywords": [
     "ai",
     "ai-sdk",

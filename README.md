@@ -2,13 +2,12 @@
 
 The **Voicefinder provider** for the [AI SDK](https://ai-sdk.dev/docs) adds
 text to speech with **Voyager 1**, Voicefinder's speech model: 800+ realistic
-voices in 55+ languages and accents, emotion tags and natural-language
+voices in 68 languages and accents, emotion tags and natural-language
 direction. It implements the AI SDK speech model specification (`SpeechModelV4`),
 so it works with `generateSpeech` from `ai`.
 
-Every file Voicefinder returns carries an inaudible AI-content watermark and
-signed [C2PA Content Credentials](https://c2pa.org). The provider hands you the
-file exactly as the API delivers it, with that marking intact.
+Files are labelled as AI-generated, as the EU AI Act requires, and the
+provider hands you each file exactly as the API delivers it.
 
 ## Setup
 
